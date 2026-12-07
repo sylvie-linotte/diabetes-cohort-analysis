@@ -1,0 +1,30 @@
+
+# macOS
+.DS_Store
+
+# Sensitive information
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# R and RStudio
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+
+# Temporary files
+*.tmp
+*.log
+~$*
+
+# IDE settings
+.vscode/
+.idea/
